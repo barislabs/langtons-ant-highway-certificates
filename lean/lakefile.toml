@@ -1,0 +1,6 @@
+name = "langton"
+version = "0.1.0"
+defaultTargets = ["Langton"]
+
+[[lean_lib]]
+name = "Langton"
