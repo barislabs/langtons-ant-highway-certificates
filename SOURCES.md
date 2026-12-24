@@ -38,8 +38,8 @@ code and evidence on independent copies. The review covered the joint
 return cases, adversarial tests of the verifier and an independent replay
 of the 512 subsets. It did not independently rerun every finite trial.
 
-Lean 4.36.0 checked the formal proofs. Lean Doctor inspected the saved
-build log for source-located errors. The JavaScript checks and written
+Lean’s kernel checked the formal proofs with Lean 4.36.0. We used Lean
+Doctor to compare the saved Lake build logs for errors. The JavaScript checks and written
 inductions establish the computer-assisted results beyond the Lean scope.
 These checks are distinct from human peer review.
 

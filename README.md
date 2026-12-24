@@ -72,6 +72,13 @@ lake env lean Tests.lean
 See [the Lean guide](lean/README.md) for the statements, data exporter
 and outstanding proof obligations.
 
+## Tools used
+
+- **Lean 4.36.0 and Lake** built the project. Lean’s kernel checked the formal proofs.
+- **Lean Doctor** checked the saved Lake build logs for errors. It is optional for reproduction.
+- **Node.js 24** ran the certificate checks and generated the Lean inputs.
+- **OpenAI Codex** assisted with the mathematics, implementation and independent AI review.
+
 ## Credit
 
 **Baris Ari · BarisLabs** directed this investigation using OpenAI Codex.
