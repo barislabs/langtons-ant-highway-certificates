@@ -1,0 +1,165 @@
+{
+  "windows": {
+    "heads": 2195,
+    "reads": 344939,
+    "repeat": 154652,
+    "first": 16764,
+    "second": 879,
+    "ok": 55985
+  },
+  "supplementary": {
+    "meetings": 137,
+    "first": 92,
+    "second": 45,
+    "late": 0,
+    "gaps": 0,
+    "atFirstBases": 220,
+    "stepSix": [
+      [
+        285217991,
+        10821
+      ],
+      [
+        285279683,
+        11153
+      ],
+      [
+        302060934,
+        6967
+      ],
+      [
+        318771399,
+        18037
+      ],
+      [
+        318834113,
+        9804
+      ],
+      [
+        318837185,
+        25647
+      ],
+      [
+        318837829,
+        6757
+      ]
+    ],
+    "offsets": {
+      "-1,2": 8,
+      "-4,0": 7,
+      "-5,1": 7
+    },
+    "nonAffine": 22,
+    "distinct": 137
+  },
+  "windowsOnly": {
+    "heads": 4840,
+    "perpendicular": 2645,
+    "modes": {
+      "same": {
+        "channels": 1980,
+        "checkedReads": 306624,
+        "failedWindows": 0,
+        "repeat": 138098,
+        "earlier": [
+          15903,
+          879
+        ],
+        "fresh": 51040,
+        "freshnessGaps": 0,
+        "certified": [
+          48927,
+          1970,
+          120,
+          1
+        ]
+      },
+      "opposite": {
+        "channels": 215,
+        "checkedReads": 38315,
+        "failedWindows": 0,
+        "repeat": 16554,
+        "earlier": [
+          861
+        ],
+        "fresh": 4945,
+        "freshnessGaps": 0,
+        "certified": [
+          4829,
+          112,
+          4,
+          0
+        ]
+      }
+    },
+    "certified": 55963,
+    "unscheduled": 22,
+    "onsetAtFirst": 220,
+    "minFirst": 6735,
+    "maxFirst": 46187,
+    "minSignedCoordinate": 87,
+    "extra": 0,
+    "finite": 0,
+    "largest": 0,
+    "omitted": {
+      "1": 4186,
+      "2": 31
+    },
+    "steps": 96609253
+  },
+  "full": {
+    "heads": 4840,
+    "perpendicular": 2645,
+    "modes": {
+      "same": {
+        "channels": 1980,
+        "checkedReads": 306624,
+        "failedWindows": 0,
+        "repeat": 138098,
+        "earlier": [
+          15903,
+          879
+        ],
+        "fresh": 51040,
+        "freshnessGaps": 0,
+        "certified": [
+          48927,
+          1970,
+          120,
+          1
+        ]
+      },
+      "opposite": {
+        "channels": 215,
+        "checkedReads": 38315,
+        "failedWindows": 0,
+        "repeat": 16554,
+        "earlier": [
+          861
+        ],
+        "fresh": 4945,
+        "freshnessGaps": 0,
+        "certified": [
+          4829,
+          112,
+          4,
+          0
+        ]
+      }
+    },
+    "certified": 55963,
+    "unscheduled": 22,
+    "onsetAtFirst": 220,
+    "minFirst": 6735,
+    "maxFirst": 46187,
+    "minSignedCoordinate": 87,
+    "extra": 7,
+    "finite": 5654,
+    "largest": 318631,
+    "omitted": {
+      "1": 4186,
+      "2": 31
+    },
+    "steps": 1831453266
+  }
+}

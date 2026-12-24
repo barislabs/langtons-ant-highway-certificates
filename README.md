@@ -8,9 +8,41 @@ on the grid always leads to the standard highway.** The same holds if
 we keep any three of his squares and put a fourth anywhere. These are
 computer-assisted results with written proofs and reproducible checks.
 
-For three removals and two additions, we prove highway formation for
-**43,560 families** in which both distances can grow independently.
-Whether *every* pair of new squares works is open.
+## What if we remove three squares and add two?
+
+Keep any nine of Cai’s squares and add two distinct black squares outside
+the original twelve. Let the ant start at (0,0) facing north.
+
+Suppose the ant first reaches one of the new squares at least **6,240 moves
+after the nine-square board would have started its highway**. If it first
+reaches the other square within the next **104 moves**, the eleven-square
+board always reaches the standard highway.
+
+This gives [130,460 infinite families](window/). In each family we can move
+both new squares together by any non-negative multiple of the nine-square
+highway’s displacement. The [computer-assisted proof](window/Proof.md)
+uses induction on that distance.
+
+In [this example](window/interop-24/stride-18-exception.json) the ant
+reaches the two new squares at moves 8,879 and 8,921. The highway begins
+at move 87,519. Oliver Boersma’s and Bartosz Naskręcki’s checkers gave
+the same exact onset for all [nine examples](window/interop-24/samples.json).
+These checks cover individual boards. The induction covers every distance.
+
+The [earlier 43,560 families](pairs/) allow the two distances to vary
+independently under different conditions. We report the counts separately.
+Whether every pair of additions works remains open.
+
+## Can you help check the Lean proof?
+
+We’re formalising the **one-addition** result in Lean. If you have Lean
+4.36.0 and a few minutes, I’d be grateful if you could try the
+[small reproduction test](contribute/) and let me know your operating
+system, how long it took and whether it passed.
+
+The test uses one completed batch. We can split its 27 parts between
+machines. We still rebuild and check every part ourselves, so this gives
+us an independent check without shortening the main computation.
 
 ## Try an example
 
@@ -36,6 +68,7 @@ periods per shift.
 | --- | --- |
 | [One new square](extension/README.md) on each of 220 triples and 66 ten-cell subsets | 577,170 finite first encounters and 6,292 infinite rays, with an induction covering every distance |
 | [Two new squares](pairs/README.md) on nine retained cells | 220 choices of retained cells, nine first channels and 22 second channels, with exact onset formulae |
+| [Two new squares reached within 104 moves of each other](window/README.md) under the late first-contact condition above | 130,438 direct schedules and 22 families treated by residue classes |
 | [An exact onset of 481](lean/Langton/Cai481.lean) | Unconditional Lean theorem covering 512 subsets and arbitrarily many further cells outside the walk |
 | [Soundness of the one-square checker](lean/Langton/CheckFamily.lean) | Lean proves that passing the finite checks implies highway formation. The complete dataset has **not** been verified by the kernel. |
 
@@ -60,6 +93,15 @@ The second replays both complete computer-assisted studies and compares
 their results with the supplied data. It takes longer. A failed certificate
 stops the run. No simulation time limit proves an infinite claim.
 
+Run the new two-addition checks separately with Python 3.10+ and Node.js 24.
+The first command checks the window counts, the exceptional families and
+the examples. The second also replays every direct schedule.
+
+```sh
+python -B window/check.py --quick
+python -B window/check.py
+```
+
 With the [pinned Lean toolchain](lean/lean-toolchain) installed, run
 
 ```sh
@@ -77,6 +119,7 @@ and outstanding proof obligations.
 - **Lean 4.36.0 and Lake** built the project. Lean’s kernel checked the formal proofs.
 - **Lean Doctor** checked the saved Lake build logs for errors. It is optional for reproduction.
 - **Node.js 24** ran the certificate checks and generated the Lean inputs.
+- **Python** runs the two independent certificate tools and the Lean reproduction test.
 - **OpenAI Codex** assisted with the mathematics, implementation and independent AI review.
 
 ## Credit

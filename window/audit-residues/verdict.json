@@ -1,0 +1,520 @@
+{
+  "bases": 220,
+  "modes": {
+    "same": {
+      "channels": 1980,
+      "checkedReads": 306624,
+      "failedWindows": 0,
+      "repeat": 138098,
+      "earlier": [
+        15903,
+        879
+      ],
+      "fresh": 51040,
+      "freshnessGaps": 0,
+      "certified": [
+        48927,
+        1970,
+        120,
+        1
+      ]
+    },
+    "opposite": {
+      "channels": 215,
+      "checkedReads": 38315,
+      "failedWindows": 0,
+      "repeat": 16554,
+      "earlier": [
+        861
+      ],
+      "fresh": 4945,
+      "freshnessGaps": 0,
+      "certified": [
+        4829,
+        112,
+        4,
+        0
+      ]
+    }
+  },
+  "unresolved": {
+    "plan-budget": 22
+  },
+  "window": 104,
+  "depthAtCut": 60,
+  "remainingOffsets": {
+    "-1,2": 8,
+    "-4,0": 7,
+    "-5,1": 7
+  },
+  "coverage": "The 22 listed families are unresolved for arbitrary depth. Their depths 0 through 256 have separate per-board tail certificates from the finite checker.",
+  "gaps": [
+    {
+      "mask": 285217991,
+      "T": 10782,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 32,
+      "first": [
+        -125,
+        141
+      ],
+      "second": [
+        -127,
+        140
+      ],
+      "read": 10821,
+      "status": "plan-budget",
+      "end": 46950
+    },
+    {
+      "mask": 285217991,
+      "T": 10782,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 79,
+      "first": [
+        -129,
+        138
+      ],
+      "second": [
+        -129,
+        134
+      ],
+      "read": 10901,
+      "status": "plan-budget",
+      "end": 84034
+    },
+    {
+      "mask": 285217991,
+      "T": 10782,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 79,
+      "first": [
+        -129,
+        138
+      ],
+      "second": [
+        -130,
+        133
+      ],
+      "read": 10903,
+      "status": "plan-budget",
+      "end": 47625
+    },
+    {
+      "mask": 285279683,
+      "T": 11118,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 28,
+      "first": [
+        -131,
+        135
+      ],
+      "second": [
+        -133,
+        134
+      ],
+      "read": 11153,
+      "status": "plan-budget",
+      "end": 44213
+    },
+    {
+      "mask": 285279683,
+      "T": 11118,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        -135,
+        132
+      ],
+      "second": [
+        -135,
+        128
+      ],
+      "read": 11233,
+      "status": "plan-budget",
+      "end": 38761
+    },
+    {
+      "mask": 285279683,
+      "T": 11118,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        -135,
+        132
+      ],
+      "second": [
+        -136,
+        127
+      ],
+      "read": 11235,
+      "status": "plan-budget",
+      "end": 49514
+    },
+    {
+      "mask": 302060741,
+      "T": 17241,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 29,
+      "first": [
+        -117,
+        147
+      ],
+      "second": [
+        -119,
+        146
+      ],
+      "read": 17277,
+      "status": "plan-budget",
+      "end": 61122
+    },
+    {
+      "mask": 302060934,
+      "T": 6932,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 28,
+      "first": [
+        124,
+        -128
+      ],
+      "second": [
+        126,
+        -127
+      ],
+      "read": 6967,
+      "status": "plan-budget",
+      "end": 42339
+    },
+    {
+      "mask": 302060934,
+      "T": 6932,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        128,
+        -125
+      ],
+      "second": [
+        128,
+        -121
+      ],
+      "read": 7047,
+      "status": "plan-budget",
+      "end": 41603
+    },
+    {
+      "mask": 302060934,
+      "T": 6932,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        128,
+        -125
+      ],
+      "second": [
+        129,
+        -120
+      ],
+      "read": 7049,
+      "status": "plan-budget",
+      "end": 90237
+    },
+    {
+      "mask": 318771399,
+      "T": 18002,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 28,
+      "first": [
+        131,
+        -143
+      ],
+      "second": [
+        133,
+        -142
+      ],
+      "read": 18037,
+      "status": "plan-budget",
+      "end": 67498
+    },
+    {
+      "mask": 318771399,
+      "T": 18002,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        135,
+        -140
+      ],
+      "second": [
+        135,
+        -136
+      ],
+      "read": 18117,
+      "status": "plan-budget",
+      "end": 111531
+    },
+    {
+      "mask": 318771399,
+      "T": 18002,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        135,
+        -140
+      ],
+      "second": [
+        136,
+        -135
+      ],
+      "read": 18119,
+      "status": "plan-budget",
+      "end": 68173
+    },
+    {
+      "mask": 318834113,
+      "T": 9769,
+      "shift": [
+        -2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 28,
+      "first": [
+        -131,
+        -126
+      ],
+      "second": [
+        -130,
+        -128
+      ],
+      "read": 9804,
+      "status": "plan-budget",
+      "end": 43180
+    },
+    {
+      "mask": 318834113,
+      "T": 9769,
+      "shift": [
+        -2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        -128,
+        -130
+      ],
+      "second": [
+        -124,
+        -130
+      ],
+      "read": 9884,
+      "status": "plan-budget",
+      "end": 42444
+    },
+    {
+      "mask": 318834113,
+      "T": 9769,
+      "shift": [
+        -2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 75,
+      "first": [
+        -128,
+        -130
+      ],
+      "second": [
+        -123,
+        -131
+      ],
+      "read": 9886,
+      "status": "plan-budget",
+      "end": 67232
+    },
+    {
+      "mask": 318837185,
+      "T": 25608,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 32,
+      "first": [
+        126,
+        -150
+      ],
+      "second": [
+        128,
+        -149
+      ],
+      "read": 25647,
+      "status": "plan-budget",
+      "end": 63563
+    },
+    {
+      "mask": 318837185,
+      "T": 25608,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 79,
+      "first": [
+        130,
+        -147
+      ],
+      "second": [
+        130,
+        -143
+      ],
+      "read": 25727,
+      "status": "plan-budget",
+      "end": 58111
+    },
+    {
+      "mask": 318837185,
+      "T": 25608,
+      "shift": [
+        2,
+        -2
+      ],
+      "mode": "same",
+      "phase": 79,
+      "first": [
+        130,
+        -147
+      ],
+      "second": [
+        131,
+        -142
+      ],
+      "read": 25729,
+      "status": "plan-budget",
+      "end": 123503
+    },
+    {
+      "mask": 318837829,
+      "T": 6721,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 29,
+      "first": [
+        -125,
+        129
+      ],
+      "second": [
+        -127,
+        128
+      ],
+      "read": 6757,
+      "status": "plan-budget",
+      "end": 42606
+    },
+    {
+      "mask": 318837829,
+      "T": 6721,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 76,
+      "first": [
+        -129,
+        126
+      ],
+      "second": [
+        -129,
+        122
+      ],
+      "read": 6837,
+      "status": "plan-budget",
+      "end": 63189
+    },
+    {
+      "mask": 318837829,
+      "T": 6721,
+      "shift": [
+        -2,
+        2
+      ],
+      "mode": "same",
+      "phase": 76,
+      "first": [
+        -129,
+        126
+      ],
+      "second": [
+        -130,
+        121
+      ],
+      "read": 6839,
+      "status": "plan-budget",
+      "end": 43281
+    }
+  ],
+  "bounded": {
+    "through": 256,
+    "count": 5654,
+    "largest": 318631
+  }
+}

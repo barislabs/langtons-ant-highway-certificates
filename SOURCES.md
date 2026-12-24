@@ -31,6 +31,21 @@
 
 ## Methods and disclosure
 
+The [104-move window proof](window/Proof.md) extends the computer-assisted
+work to simultaneous translations of the two new squares. We tested the
+[shared certificate format](https://github.com/oliverboersma/langtons-ant-4x4/blob/622936ef3cfd41bfd1e15107b7cb755e512c0d8a/certificates/FORMAT.md)
+described by [Oliver Boersma](https://github.com/nasqret/langton/issues/1#issuecomment-8040475411)
+and [Bartosz Naskręcki](https://github.com/nasqret/langton/issues/1#issuecomment-8041793758).
+See [the pinned implementations and licences](window/README.md#sources-and-tools).
+The board coordinates are unique. `T` can be later than the onset.
+The two tools independently recover the onset for the examples.
+
+The [Lean pilot](contribute/) concerns a separate one-addition proof.
+Its checked interval is part of the unfinished formalisation. Codex
+agents prepared the package and tested separate worker and coordinator
+copies. A separate Astra agent reviewed the assignment protocol and
+the connection to the conditional theorem.
+
 Baris Ari · BarisLabs selected the question and directed the work.
 OpenAI Codex agents developed the mathematical arguments, implementations,
 formal proofs and text. Separate AI agents reviewed the statements,

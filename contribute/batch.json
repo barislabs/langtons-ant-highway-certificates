@@ -1,0 +1,235 @@
+{
+  "prefix": {
+    "Langton.Physical": [],
+    "Langton.Packed": [],
+    "Langton.Flat": [],
+    "Langton.Coverage": [],
+    "Langton.Standard": [],
+    "Langton.Insertion": [],
+    "Langton.Highway": [],
+    "Langton.Family": [],
+    "Langton.Guards": [],
+    "Langton.PackedTrace": [],
+    "Langton.Shared": [],
+    "Langton.History": [],
+    "Langton.FastGuard": [],
+    "FastNarrow": [],
+    "ScheduledEarly": [],
+    "Jobs.M7.T0.Prefix": [
+      "Langton.Cai7.T0.nextReached",
+      "Langton.Cai7.T0.history"
+    ]
+  },
+  "parts": {
+    "Jobs.M7.T0.Part0": [
+      "Langton.Cai7.T0.C110.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part1": [
+      "Langton.Cai7.T0.C25.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part2": [
+      "Langton.Cai7.T0.C188.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part3": [
+      "Langton.Cai7.T0.C286.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part4": [
+      "Langton.Cai7.T0.C380.solvedBranch",
+      "Langton.Cai7.T0.C41.solvedBranch",
+      "Langton.Cai7.T0.C184.solvedBranch",
+      "Langton.Cai7.T0.C139.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part5": [
+      "Langton.Cai7.T0.C27.solvedBranch",
+      "Langton.Cai7.T0.C81.solvedBranch",
+      "Langton.Cai7.T0.C55.solvedBranch",
+      "Langton.Cai7.T0.C54.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part6": [
+      "Langton.Cai7.T0.C11.solvedBranch",
+      "Langton.Cai7.T0.C3.solvedBranch",
+      "Langton.Cai7.T0.C275.solvedBranch",
+      "Langton.Cai7.T0.C339.solvedBranch",
+      "Langton.Cai7.T0.C314.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part7": [
+      "Langton.Cai7.T0.C371.solvedBranch",
+      "Langton.Cai7.T0.C270.solvedBranch",
+      "Langton.Cai7.T0.C130.solvedBranch",
+      "Langton.Cai7.T0.C149.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part8": [
+      "Langton.Cai7.T0.C205.solvedBranch",
+      "Langton.Cai7.T0.C320.solvedBranch",
+      "Langton.Cai7.T0.C289.solvedBranch",
+      "Langton.Cai7.T0.C129.solvedBranch",
+      "Langton.Cai7.T0.C190.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part9": [
+      "Langton.Cai7.T0.C382.solvedBranch",
+      "Langton.Cai7.T0.C173.solvedBranch",
+      "Langton.Cai7.T0.C64.solvedBranch",
+      "Langton.Cai7.T0.C79.solvedBranch",
+      "Langton.Cai7.T0.C337.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part10": [
+      "Langton.Cai7.T0.C42.solvedBranch",
+      "Langton.Cai7.T0.C318.solvedBranch",
+      "Langton.Cai7.T0.C20.solvedBranch",
+      "Langton.Cai7.T0.C148.solvedBranch",
+      "Langton.Cai7.T0.C21.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part11": [
+      "Langton.Cai7.T0.C66.solvedBranch",
+      "Langton.Cai7.T0.C65.solvedBranch",
+      "Langton.Cai7.T0.C319.solvedBranch",
+      "Langton.Cai7.T0.C119.solvedBranch",
+      "Langton.Cai7.T0.C348.solvedBranch",
+      "Langton.Cai7.T0.C84.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part12": [
+      "Langton.Cai7.T0.C450.solvedBranch",
+      "Langton.Cai7.T0.C35.solvedBranch",
+      "Langton.Cai7.T0.C366.solvedBranch",
+      "Langton.Cai7.T0.C284.solvedBranch",
+      "Langton.Cai7.T0.C103.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part13": [
+      "Langton.Cai7.T0.C328.solvedBranch",
+      "Langton.Cai7.T0.C10.solvedBranch",
+      "Langton.Cai7.T0.C109.solvedBranch",
+      "Langton.Cai7.T0.C26.solvedBranch",
+      "Langton.Cai7.T0.C150.solvedBranch",
+      "Langton.Cai7.T0.C448.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part14": [
+      "Langton.Cai7.T0.C367.solvedBranch",
+      "Langton.Cai7.T0.C69.solvedBranch",
+      "Langton.Cai7.T0.C260.solvedBranch",
+      "Langton.Cai7.T0.C56.solvedBranch",
+      "Langton.Cai7.T0.C183.solvedBranch",
+      "Langton.Cai7.T0.C7.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part15": [
+      "Langton.Cai7.T0.C355.solvedBranch",
+      "Langton.Cai7.T0.C381.solvedBranch",
+      "Langton.Cai7.T0.C285.solvedBranch",
+      "Langton.Cai7.T0.C315.solvedBranch",
+      "Langton.Cai7.T0.C140.solvedBranch",
+      "Langton.Cai7.T0.C454.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part16": [
+      "Langton.Cai7.T0.C271.solvedBranch",
+      "Langton.Cai7.T0.C203.solvedBranch",
+      "Langton.Cai7.T0.C276.solvedBranch",
+      "Langton.Cai7.T0.C37.solvedBranch",
+      "Langton.Cai7.T0.C168.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part17": [
+      "Langton.Cai7.T0.C118.solvedBranch",
+      "Langton.Cai7.T0.C165.solvedBranch",
+      "Langton.Cai7.T0.C12.solvedBranch",
+      "Langton.Cai7.T0.C372.solvedBranch",
+      "Langton.Cai7.T0.C357.solvedBranch",
+      "Langton.Cai7.T0.C154.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part18": [
+      "Langton.Cai7.T0.C80.solvedBranch",
+      "Langton.Cai7.T0.C138.solvedBranch",
+      "Langton.Cai7.T0.C104.solvedBranch",
+      "Langton.Cai7.T0.C449.solvedBranch",
+      "Langton.Cai7.T0.C342.solvedBranch",
+      "Langton.Cai7.T0.C215.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part19": [
+      "Langton.Cai7.T0.C128.solvedBranch",
+      "Langton.Cai7.T0.C6.solvedBranch",
+      "Langton.Cai7.T0.C329.solvedBranch",
+      "Langton.Cai7.T0.C441.solvedBranch",
+      "Langton.Cai7.T0.C36.solvedBranch",
+      "Langton.Cai7.T0.C163.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part20": [
+      "Langton.Cai7.T0.C200.solvedBranch",
+      "Langton.Cai7.T0.C0.solvedBranch",
+      "Langton.Cai7.T0.C71.solvedBranch",
+      "Langton.Cai7.T0.C40.solvedBranch",
+      "Langton.Cai7.T0.C356.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part21": [
+      "Langton.Cai7.T0.C274.solvedBranch",
+      "Langton.Cai7.T0.C22.solvedBranch",
+      "Langton.Cai7.T0.C365.solvedBranch",
+      "Langton.Cai7.T0.C185.solvedBranch",
+      "Langton.Cai7.T0.C164.solvedBranch",
+      "Langton.Cai7.T0.C204.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part22": [
+      "Langton.Cai7.T0.C327.solvedBranch",
+      "Langton.Cai7.T0.C261.solvedBranch",
+      "Langton.Cai7.T0.C120.solvedBranch",
+      "Langton.Cai7.T0.C175.solvedBranch",
+      "Langton.Cai7.T0.C153.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part23": [
+      "Langton.Cai7.T0.C442.solvedBranch",
+      "Langton.Cai7.T0.C259.solvedBranch",
+      "Langton.Cai7.T0.C2.solvedBranch",
+      "Langton.Cai7.T0.C174.solvedBranch",
+      "Langton.Cai7.T0.C155.solvedBranch",
+      "Langton.Cai7.T0.C5.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part24": [
+      "Langton.Cai7.T0.C199.solvedBranch",
+      "Langton.Cai7.T0.C453.solvedBranch",
+      "Langton.Cai7.T0.C198.solvedBranch",
+      "Langton.Cai7.T0.C70.solvedBranch",
+      "Langton.Cai7.T0.C399.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part25": [
+      "Langton.Cai7.T0.C105.solvedBranch",
+      "Langton.Cai7.T0.C385.solvedBranch",
+      "Langton.Cai7.T0.C370.solvedBranch",
+      "Langton.Cai7.T0.C133.solvedBranch",
+      "Langton.Cai7.T0.C86.solvedBranch"
+    ],
+    "Jobs.M7.T0.Part26": [
+      "Langton.Cai7.T0.C108.solvedBranch",
+      "Langton.Cai7.T0.C269.solvedBranch",
+      "Langton.Cai7.T0.C85.solvedBranch",
+      "Langton.Cai7.T0.C1.solvedBranch",
+      "Langton.Cai7.T0.C338.solvedBranch",
+      "Langton.Cai7.T0.C189.solvedBranch"
+    ]
+  },
+  "final": {
+    "Jobs.M7.T0.Final": [
+      "Langton.Cai7.T0.interval",
+      "Langton.Cai7.T0.highway"
+    ]
+  },
+  "row": [
+    7,
+    0,
+    455,
+    126,
+    494311
+  ],
+  "seed": [
+    [
+      -2,
+      1
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      11
+    ]
+  ],
+  "input_sha256": "b3c5abe944ae93d8d65462bcc73546bda87a44317806459825d3e1e6b6ef9066",
+  "plan_sha256": "21af51c13daf61e82d11869f24efe5bc8f7a5f20ea96b74d34ca6c2b81e36dc3",
+  "source_commit": "d826ed9d099d94294a4f2d29e674df2d72d89051"
+}

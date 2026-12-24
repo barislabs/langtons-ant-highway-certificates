@@ -1,0 +1,39 @@
+{
+  "windows": {
+    "heads": 2645,
+    "reads": 403021,
+    "repeat": 172881,
+    "first": 23821,
+    "second": 3903,
+    "ok": 74475
+  },
+  "full": {
+    "heads": 4840,
+    "same": 1980,
+    "opposite": 215,
+    "perp": 2645,
+    "repeat": 172881,
+    "earlier": 27724,
+    "laterDepthOnly": 0,
+    "valid": 74475,
+    "counts": [
+      71585,
+      2723,
+      163,
+      4
+    ],
+    "minFirst": 6737,
+    "minAbs": 88,
+    "extra": 20,
+    "overlaps": 178,
+    "pOverlap": 115,
+    "qOverlap": 63,
+    "lateHits": 0,
+    "preBlocks": [
+      23821,
+      3903
+    ],
+    "maxFirst": 46169,
+    "steps": 1527212451
+  }
+}
