@@ -1,5 +1,38 @@
 # Langton’s ant highway certificates
 
+How much would we have to change one of the three nine-square starts
+to get down to eight?
+
+Choose [Bartosz Naskręcki’s 9 or Henrique Balieiro’s 9b or 9c](nines/seeds.json).
+Start at (0,0) facing north.
+
+* **Keep any seven** and put an eighth anywhere else on the grid.
+  The ant always reaches the standard highway.
+* **Keep any three** and put a fourth anywhere else.
+  Again the ant always reaches the standard highway.
+
+So an eight-square counterexample would need at least two squares
+outside each of the three starts. We still don’t know whether one exists
+or whether every four-square start reaches the highway.
+
+[Aussiemini’s result](https://github.com/nasqret/langton/issues/1#issuecomment-8094254285)
+covers every proper subset, with an exception for restoring the original
+nine. Our [independent JavaScript check](nines/) covers the four- and
+eight-square rows and the five-square example with three insertions.
+The proof is computer-assisted.
+
+With Node.js 24 and no npm dependencies, run the examples, the
+three-insertion check and the complete four- and eight-square replay
+from the repository root.
+
+```sh
+node nines/replay.cjs
+node nines/replay.cjs --416
+node nines/replay.cjs --all
+```
+
+## Peiyuan Cai’s twelve-square start
+
 Can we get an eleven-square counterexample by changing Peiyuan Cai’s
 [twelve-square start](https://github.com/Peiyuan-Cai/langton-ant-spiral-12/blob/6b82a159548e8b5914fdf0406af92279256d8164/seed.json)?
 
@@ -35,7 +68,7 @@ Whether every pair of additions works remains open.
 
 ## Can you help check the Lean proof?
 
-We’re formalising the **one-addition** result in Lean. If you have Lean
+We’re formalising the **one-addition result for Cai’s start** in Lean. If you have Lean
 4.36.0 and a few minutes, I’d be grateful if you could try the
 [small reproduction test](contribute/) and let me know your operating
 system, how long it took and whether it passed.
@@ -64,6 +97,9 @@ periods per shift.
 
 ## What has been proved?
 
+The table below concerns Cai’s twelve-square start. The
+[checks on the three nines](nines/) are separate.
+
 | Result | Evidence |
 | --- | --- |
 | [One new square](extension/README.md) on each of 220 triples and 66 ten-cell subsets | 577,170 finite first encounters and 6,292 infinite rays, with an induction covering every distance |
@@ -81,6 +117,9 @@ bounded region is a separate [unboundedness result](https://github.com/barislabs
 
 ## Reproduce the checks
 
+For the three nines, use `node nines/replay.cjs --all` and
+`node nines/replay.cjs --416`. The commands below concern Cai’s start.
+
 Use Node.js 24. There are no npm dependencies. From the repository root run
 
 ```sh
@@ -89,11 +128,11 @@ node check.cjs --all
 ```
 
 The first command runs examples, regressions and rejection tests.
-The second replays both complete computer-assisted studies and compares
+The second replays the original one- and two-addition studies for Cai’s start and compares
 their results with the supplied data. It takes longer. A failed certificate
 stops the run. No simulation time limit proves an infinite claim.
 
-Run the new two-addition checks separately with Python 3.10+ and Node.js 24.
+Run the 104-move two-addition checks separately with Python 3.10+ and Node.js 24.
 The first command checks the window counts, the exceptional families and
 the examples. The second also replays every direct schedule.
 

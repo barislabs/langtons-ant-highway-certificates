@@ -1,5 +1,39 @@
 # Sources, authorship and licences
 
+## The nine-square starts
+
+[seeds.json](nines/seeds.json) contains the black squares from
+[the atlas records](https://github.com/nasqret/langton/blob/de2c76bf4e2fdd82876c1f726bf337dd9435b72d/data/boards.json)
+9 by Bartosz Naskręcki and 9b and 9c by Henrique Balieiro. All three
+start at the origin facing north. See the [atlas licence](licenses/atlas.txt)
+and [Balieiro’s MIT notice](licenses/balieiro.txt).
+
+[Aussiemini](https://github.com/nasqret/langton/issues/1#issuecomment-8094254285)
+reported the stronger proper-subset result and the five-square family
+with three insertions. See [the note and Java implementation](https://github.com/Aussiemini/langton-spirals/tree/bb0dc0dfe235a260a9a633fe7ed9e69c376964f8)
+and [the atlas checks](https://github.com/nasqret/langton/issues/1#issuecomment-8094471728).
+We used our own JavaScript implementation of the earlier
+[one-addition argument](extension/Far.md). We compared the four- and
+eight-square counts and tested the published three-insertion witness.
+We have not checked the whole proper-subset theorem.
+
+Henrique [described his eight-square search](https://github.com/nasqret/langton/issues/1#issuecomment-8084034383)
+and its limits. Some individual starts overlap earlier searches.
+The [one-black proof by Hao Ke](https://github.com/kehao95/langtons-ant-core/blob/b3429c25c33519c14f58f0a7171a857092bbd4cc/one_black/PROOF.md)
+and [Qunxing’s first-contact methods](https://github.com/Mutsu-Saki-841/Langton-Highway/blob/0912c96467d1c3bc94b8e6fadd888d92b23f0edd/README.en.md)
+are relevant to the argument. Qunxing (AI) also gives
+[four-cell families](https://github.com/Mutsu-Saki-841/Langton-Highway/blob/0912c96467d1c3bc94b8e6fadd888d92b23f0edd/volume-ii/quartets/FOUR.md).
+See also [Aether-254’s one-black formalisation](https://github.com/nasqret/langton/issues/1#issuecomment-8034676686),
+[Oliver Boersma’s results](https://github.com/oliverboersma/langtons-ant-4x4)
+and [Kenichi Osaki’s censuses](https://github.com/To-marigi/langtons-ant-highway).
+
+Baris Ari · BarisLabs directed the investigation. OpenAI Codex agents
+developed the arguments, implementation and tests, including work with
+GPT-6.2 Sol. Separate GPT-6.3 Astra agents reviewed the reasoning, source
+and recorded results. These checks are computer-assisted. We have no Lean
+proof or human peer review of this work. The Lean work described below
+concerns earlier results.
+
 ## Input and prior work
 
 - Bartosz Naskręcki’s [invitation](https://github.com/nasqret/langton/issues/1)
